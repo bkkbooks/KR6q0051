@@ -1,0 +1,348 @@
+canonical_identifier: bkk:krp/KR6q0051/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0051/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 優婆夷志
+  identifiers:
+    krp: KR6q0051
+    cbeta: X87n1621
+    cbeta_old_id: X87n1621
+    authorityid: CA0003811
+    json_key: X1621
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1621.xml
+    old_id: X87n1621
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0051_000-X.yaml, hash: 'sha256:f7de4743a8de0139e1e2a397245cc699d2b7acea3b0d4cb164f214d0573c9849'}
+  - {seq: 1, filename: KR6q0051_001-X.yaml, hash: 'sha256:142a4e2b9a8153117fdfbc99b7bf2dc4f8c9481f3df854678b4498655c6acead'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0051_000-X.markers.yaml, hash: 'sha256:03f558b9e3dd4a3b79c1a5e838703c688b2da930d99c01385c4900b9fff93a13'}
+  - {seq: 1, role: markers, filename: assets/KR6q0051_001-X.markers.yaml, hash: 'sha256:8f1ff7fa9f2b1caa495283ef0d63d7277826f5603e52364086dddb0fef050871'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0051_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 優婆夷志目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 7974
+  label: 優婆夷志
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 龐行婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-2
+    span:
+    - body
+    - 152
+    - 152
+  label: 靈照女
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-3
+    span:
+    - body
+    - 419
+    - 419
+  label: 煎茶婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-4
+    span:
+    - body
+    - 702
+    - 702
+  label: 凌行婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-5
+    span:
+    - body
+    - 1170
+    - 1170
+  label: 李行婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-6
+    span:
+    - body
+    - 1370
+    - 1370
+  label: 臺山婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-7
+    span:
+    - body
+    - 1935
+    - 1935
+  label: 轉藏婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-8
+    span:
+    - body
+    - 2309
+    - 2309
+  label: 一掌婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-9
+    span:
+    - body
+    - 2428
+    - 2428
+  label: 無語婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-10
+    span:
+    - body
+    - 2686
+    - 2686
+  label: 插田婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-11
+    span:
+    - body
+    - 2856
+    - 2856
+  label: 寄宿婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-12
+    span:
+    - body
+    - 3036
+    - 3036
+  label: 臨齋婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-13
+    span:
+    - body
+    - 3082
+    - 3082
+  label: 鄭十三娘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-14
+    span:
+    - body
+    - 3357
+    - 3357
+  label: 住菴婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-15
+    span:
+    - body
+    - 3531
+    - 3531
+  label: 平田嫂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-16
+    span:
+    - body
+    - 3717
+    - 3717
+  label: 閉門婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-17
+    span:
+    - body
+    - 3872
+    - 3872
+  label: 鳳林婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-18
+    span:
+    - body
+    - 4064
+    - 4064
+  label: 賣餅婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-19
+    span:
+    - body
+    - 4357
+    - 4357
+  label: 拋兒婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-20
+    span:
+    - body
+    - 4693
+    - 4693
+  label: 甘贄妻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-21
+    span:
+    - body
+    - 5027
+    - 5027
+  label: 崔練師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-22
+    span:
+    - body
+    - 5323
+    - 5323
+  label: 陳道婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-23
+    span:
+    - body
+    - 5469
+    - 5469
+  label: 俞道婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-24
+    span:
+    - body
+    - 5984
+    - 5984
+  label: 燒庵婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-25
+    span:
+    - body
+    - 6285
+    - 6285
+  label: 行錢婦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-26
+    span:
+    - body
+    - 6406
+    - 6406
+  label: 覺庵祖道人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-27
+    span:
+    - body
+    - 6827
+    - 6827
+  label: 明令人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-28
+    span:
+    - body
+    - 7088
+    - 7088
+  label: 范縣君
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-29
+    span:
+    - body
+    - 7313
+    - 7313
+  label: 秦國夫人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0051_X_001-mulu-30
+    span:
+    - body
+    - 7670
+    - 7670
+  label: 沈道婆
+  type: mulu
+  level: 1
+hash: sha256:94d4b49dc9ee37870a12a54529876e9eff29ecc3a21c77f40a5d221618e99faa

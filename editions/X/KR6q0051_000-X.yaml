@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6q0051/x/v1/juan/0
+seq: 0
+front:
+  text: 優婆夷志目錄龐行婆靈照女煎茶婆凌行婆李行婆臺山婆轉藏婆一掌婆無語婆插田婆寄宿婆臨齋婆鄭十三娘住菴婆平田嫂閉門婆鳳林婆賣餅婆拋兒婆甘贄妻崔練師陳道婆俞道婆燒菴婆行錢婆覺菴祖道人明令人范縣君秦國夫人沈道婆目錄終
+  hash: sha256:71ea9babb528714429f5ead904cd46caf7db699a711539c5b2f6398e1accf6b3
+  markers:
+  - {type: 其他, offset: 0, content: 優婆夷志目錄, id: KR6q0051_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 優婆夷志
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1621.xml
+    old_id: X87n1621
+hash: sha256:f7de4743a8de0139e1e2a397245cc699d2b7acea3b0d4cb164f214d0573c9849
