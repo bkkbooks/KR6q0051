@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0051_000-X.yaml, hash: 'sha256:f7de4743a8de0139e1e2a397245cc699d2b7acea3b0d4cb164f214d0573c9849'}
+  - {seq: 0, filename: KR6q0051_000-X.yaml, hash: 'sha256:ea529eda85dac8d31b132b3376c8593ec24c8fb392becae3567825e79f4d367b'}
   - {seq: 1, filename: KR6q0051_001-X.yaml, hash: 'sha256:142a4e2b9a8153117fdfbc99b7bf2dc4f8c9481f3df854678b4498655c6acead'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0051_000-X.markers.yaml, hash: 'sha256:03f558b9e3dd4a3b79c1a5e838703c688b2da930d99c01385c4900b9fff93a13'}
+  - {seq: 0, role: markers, filename: assets/KR6q0051_000-X.markers.yaml, hash: 'sha256:27bdab7273170d88daead255a513e902490ef7d6c75c2d2e4f5537831766c917'}
   - {seq: 1, role: markers, filename: assets/KR6q0051_001-X.markers.yaml, hash: 'sha256:8f1ff7fa9f2b1caa495283ef0d63d7277826f5603e52364086dddb0fef050871'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0051_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 優婆夷志目錄
@@ -345,4 +345,4 @@ table_of_contents:
   label: 沈道婆
   type: mulu
   level: 1
-hash: sha256:94d4b49dc9ee37870a12a54529876e9eff29ecc3a21c77f40a5d221618e99faa
+hash: sha256:0439b488da89b38884b7337b87626994c6646431b7e5d3cf50dbc0ee9a5a0e9a
